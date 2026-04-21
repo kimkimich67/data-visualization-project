@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dataset Analyzer</title>
+</head>
+<body>
+
+<h2>Upload Dataset</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="file">
+    <button type="submit">Analyze Dataset</button>
+</form>
+
+<hr>
+
+<h3>Preview</h3>
+{{ table|safe }}
+
+<h3>Chart</h3>
+{{ plot|safe }}
+
+<h3>Insights</h3>
+<p>{{ insight }}</p>
+
+</body>
+</html>
